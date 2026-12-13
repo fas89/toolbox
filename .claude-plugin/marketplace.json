@@ -52,6 +52,30 @@
         "homoglyph"
       ],
       "category": "security"
+    },
+    {
+      "name": "mac-tidy",
+      "source": "./skills/mac-tidy",
+      "skills": [
+        "./"
+      ],
+      "description": "Frees disk space on a Mac with each tool's own prune command plus Mole, and keeps it free with a weekly launchd schedule. Never deletes your files or empties the Trash without asking.",
+      "author": {
+        "name": "fas89",
+        "url": "https://github.com/fas89"
+      },
+      "homepage": "https://github.com/fas89/toolbox/tree/main/skills/mac-tidy",
+      "repository": "https://github.com/fas89/toolbox",
+      "license": "MIT",
+      "keywords": [
+        "macos",
+        "disk-space",
+        "cleanup",
+        "launchd",
+        "mole",
+        "homebrew"
+      ],
+      "category": "productivity"
     }
   ]
 }

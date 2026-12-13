@@ -11,6 +11,7 @@ you don't have to build them yourself.
 |---|---|
 | [**borrow-before-build**](skills/borrow-before-build/) | Before your agent builds anything non-trivial from scratch, it checks your codebase and dependencies, searches for open-source prior art, and shows you receipts. Then it decides whether to depend on it, vendor it, adapt the pattern, or diverge on purpose. |
 | [**clean-invisible-unicode**](skills/clean-invisible-unicode/) | Finds and removes characters you can't see: zero-width spaces, Trojan Source bidi controls, hidden tag-character instructions, variation-selector payloads, invisible Hangul-filler variables. Emoji and complex scripts keep working. Ships a stdlib-only Python scanner that doubles as a CI gate. |
+| [**mac-tidy**](skills/mac-tidy/) | Frees disk space on a Mac with the tools that already know what is safe to delete (Homebrew, uv, npm, pnpm, Docker, [Mole](https://github.com/tw93/Mole)), and keeps it free with a weekly schedule. Works without an agent; with one, it walks you through the bigger decisions. |
 
 Every skill uses the open [Agent Skills](https://agentskills.io) format: a folder
 with a `SKILL.md`. It works in Claude Code and in other agents that read
@@ -24,6 +25,7 @@ with a `SKILL.md`. It works in Claude Code and in other agents that read
 /plugin marketplace add fas89/toolbox
 /plugin install borrow-before-build@fas89
 /plugin install clean-invisible-unicode@fas89
+/plugin install mac-tidy@fas89
 ```
 
 Each skill is its own plugin, so install only the ones you want. Skills fire on their own
